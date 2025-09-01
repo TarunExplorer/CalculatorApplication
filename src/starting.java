@@ -46,8 +46,5 @@ public class starting {
                 System.out.println("Invalid input");
         }
     }
-
-    void ask(){
-        System.out.println("Do you want to continue?");
-    }
 }
+
